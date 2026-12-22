@@ -53,6 +53,29 @@
     ]
   },
   {
+    "dedupeKey": "job:0af0be7b-a531-4270-b367-d8f896bfc58b",
+    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
+    "company": "Micron",
+    "companyDomain": "micron.com",
+    "role": "Engineer, DPG Embedded PE",
+    "applyUrl": "https://www.landed.jobs/jobs/0af0be7b-a531-4270-b367-d8f896bfc58b?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A0af0be7b-a531-4270-b367-d8f896bfc58b",
+    "location": "Manassas, VA",
+    "locations": [
+      "Manassas, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$930B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:315ef2dc-4b14-44f1-988a-d1738b02e352",
     "companyId": "company_c26456e17d213224adcbf8ab7cf545a7",
     "company": "ASML",
@@ -119,6 +142,31 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$239B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:ee4353a9-bbc1-4fca-9d83-ab0f121bc01d",
+    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
+    "company": "Micron",
+    "companyDomain": "micron.com",
+    "role": "Intern - SSD Firmware",
+    "applyUrl": "https://www.landed.jobs/jobs/ee4353a9-bbc1-4fca-9d83-ab0f121bc01d?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Aee4353a9-bbc1-4fca-9d83-ab0f121bc01d",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "intern",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$930B valuation"
     ]
   },
   {
@@ -849,32 +897,6 @@
     ]
   },
   {
-    "dedupeKey": "job:c016a191-2ef4-4e31-bb02-3e7104188392",
-    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
-    "company": "NVIDIA",
-    "companyDomain": "nvidia.com",
-    "role": "System Software Engineer - CPU SoC Boot Firmware",
-    "applyUrl": "https://www.landed.jobs/jobs/c016a191-2ef4-4e31-bb02-3e7104188392?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Ac016a191-2ef4-4e31-bb02-3e7104188392",
-    "location": "Santa Clara, CA · Boulder, CO",
-    "locations": [
-      "Santa Clara, CA",
-      "Boulder, CO"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$4.9T valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:0ad63fb6-93f3-4921-b895-a14bf2be7f64",
     "companyId": "company_5f3ed25a8fbe17e0ec38fb3fc85bf8e5",
     "company": "Waymo",
@@ -1444,6 +1466,31 @@
     ]
   },
   {
+    "dedupeKey": "job:c64d5a7a-55a9-489c-b0ec-313c1eff0b5b",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Senior Staff Software Engineer, Client Platforms - Firmware and Hardware",
+    "applyUrl": "https://www.landed.jobs/jobs/c64d5a7a-55a9-489c-b0ec-313c1eff0b5b?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Ac64d5a7a-55a9-489c-b0ec-313c1eff0b5b",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-11T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:42573ab4-75b0-417e-b9a6-25dba925ae2b",
     "companyId": "company_5f3ed25a8fbe17e0ec38fb3fc85bf8e5",
     "company": "Waymo",
@@ -1551,29 +1598,6 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:cae09303-41e3-4b44-8f36-9847279a675a",
-    "companyId": "company_b5f69449ca7b530e0650630af1e38abc",
-    "company": "Broadcom",
-    "companyDomain": "broadcom.com",
-    "role": "Firmware Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/cae09303-41e3-4b44-8f36-9847279a675a?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Acae09303-41e3-4b44-8f36-9847279a675a",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-12-09T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$1.9T valuation"
     ]
   },
   {
@@ -1835,10 +1859,10 @@
     "companyDomain": "appliedintuition.com",
     "role": "Engineering Manager, Applied Collaborative Autonomy",
     "applyUrl": "https://www.landed.jobs/jobs/19efb3ac-c9c2-44c0-b17a-bddaced09476?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A19efb3ac-c9c2-44c0-b17a-bddaced09476",
-    "location": "Washington, D.C., DC · Sunnyvale, CA",
+    "location": "Sunnyvale, CA · Washington, D.C., DC",
     "locations": [
-      "Washington, D.C., DC",
-      "Sunnyvale, CA"
+      "Sunnyvale, CA",
+      "Washington, D.C., DC"
     ],
     "remote": "",
     "region": "us",
@@ -1898,31 +1922,6 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$852B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:330dd4bd-3a31-4eb0-816a-683aede0bc2d",
-    "companyId": "company_1a1f1762241d4347f22ce5defa6ebcc5",
-    "company": "Applied Materials",
-    "companyDomain": "appliedmaterials.com",
-    "role": "Robotic Systems Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/330dd4bd-3a31-4eb0-816a-683aede0bc2d?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A330dd4bd-3a31-4eb0-816a-683aede0bc2d",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "mid",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-07T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$403B valuation"
     ]
   },
   {
@@ -2257,33 +2256,6 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$188B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:5b3307f6-d244-44a1-aba0-6a9a3d498116",
-    "companyId": "company_cb9c4d4baf84d70577958c53640bec51",
-    "company": "Sunday",
-    "companyDomain": "sunday.ai",
-    "role": "Robotics Systems Engineering Intern - Spring 2027",
-    "applyUrl": "https://www.landed.jobs/jobs/5b3307f6-d244-44a1-aba0-6a9a3d498116?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A5b3307f6-d244-44a1-aba0-6a9a3d498116",
-    "location": "Redwood City, CA",
-    "locations": [
-      "Redwood City, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "intern",
-    "skills": [
-      "Python",
-      "C++",
-      "computer vision"
-    ],
-    "posted": "2026-12-04T00:57:09.476Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$1.1B valuation"
     ]
   },
   {
@@ -2932,6 +2904,141 @@
     ]
   },
   {
+    "dedupeKey": "job:9568b02c-f569-448b-b55b-6429209491da",
+    "companyId": "company_818bb27153c40e7d0d4f9a1c356df31c",
+    "company": "Saronic Technologies",
+    "companyDomain": "saronic.com",
+    "role": "Mission Operations Engineer (Program)",
+    "applyUrl": "https://www.landed.jobs/jobs/9568b02c-f569-448b-b55b-6429209491da?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A9568b02c-f569-448b-b55b-6429209491da",
+    "location": "San Diego, CA",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-11-25T23:35:24.814Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$9.3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:657c60b7-07ca-429f-9893-3955245e1f1d",
+    "companyId": "company_818bb27153c40e7d0d4f9a1c356df31c",
+    "company": "Saronic Technologies",
+    "companyDomain": "saronic.com",
+    "role": "Mission Operations Engineer (Platform)",
+    "applyUrl": "https://www.landed.jobs/jobs/657c60b7-07ca-429f-9893-3955245e1f1d?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A657c60b7-07ca-429f-9893-3955245e1f1d",
+    "location": "Virginia Beach, VA",
+    "locations": [
+      "Virginia Beach, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "entry",
+    "skills": [
+      "autonomous navigation",
+      "perception",
+      "communications",
+      "sensor integration",
+      "data logging",
+      "telemetry monitoring",
+      "EO/IR",
+      "radar",
+      "IMU",
+      "data processing",
+      "embedded systems",
+      "real-time computing"
+    ],
+    "posted": "2026-11-25T23:32:23.684Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$9.3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:7c894f76-ecea-48fc-a6ab-2bca642b6a50",
+    "companyId": "company_2412a11d937cd925979b43ccc383e95f",
+    "company": "Texas Instruments",
+    "companyDomain": "ti.com",
+    "role": "Robotics Systems Architect – Smart Manufacturing",
+    "applyUrl": "https://www.landed.jobs/jobs/7c894f76-ecea-48fc-a6ab-2bca642b6a50?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A7c894f76-ecea-48fc-a6ab-2bca642b6a50",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "C++",
+      "REST APIs"
+    ],
+    "posted": "2026-12-21T12:42:45.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:5b7ab88b-3bb5-4900-b9f3-dd7815f6b06d",
+    "companyId": "company_7e0372b254ef39b2dd87db282918a40a",
+    "company": "Symbotic",
+    "companyDomain": "symbotic.com",
+    "role": "Cell Operator",
+    "applyUrl": "https://www.landed.jobs/jobs/5b7ab88b-3bb5-4900-b9f3-dd7815f6b06d?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A5b7ab88b-3bb5-4900-b9f3-dd7815f6b06d",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$25B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:7480d500-2680-431a-b4d6-6f8123e60e13",
+    "companyId": "company_7e0372b254ef39b2dd87db282918a40a",
+    "company": "Symbotic",
+    "companyDomain": "symbotic.com",
+    "role": "Robotics Controls Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/7480d500-2680-431a-b4d6-6f8123e60e13?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A7480d500-2680-431a-b4d6-6f8123e60e13",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "Tableau"
+    ],
+    "posted": "2026-12-20T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$25B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:730a3194-4b9e-43da-8d46-752b4d41ca18",
     "companyId": "company_d053a52470e71086531f20bbe8d8af5a",
     "company": "Varda Space Industries",
@@ -3207,6 +3314,37 @@
     ]
   },
   {
+    "dedupeKey": "job:0e7281da-2027-4c10-9d23-d3c0d2280c34",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "Engineer II – Embedded Software",
+    "applyUrl": "https://www.landed.jobs/jobs/0e7281da-2027-4c10-9d23-d3c0d2280c34?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A0e7281da-2027-4c10-9d23-d3c0d2280c34",
+    "location": "Broomfield, CO +2",
+    "locations": [
+      "Broomfield, CO",
+      "Westminster, CO",
+      "Boulder, CO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "Rust",
+      "C++",
+      "Ruby",
+      "Containerization",
+      "CI/CD"
+    ],
+    "posted": "2026-12-16T22:05:21.791Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:6fe71d11-8487-48df-a503-408ea1982056",
     "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
     "company": "BAE Systems",
@@ -3381,31 +3519,6 @@
     ]
   },
   {
-    "dedupeKey": "job:c285f9ab-df67-49a7-b237-78e143d93d05",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "Guidance, Navigation, and Control Systems Engineer (ONSITE & Relocation Available)",
-    "applyUrl": "https://www.landed.jobs/jobs/c285f9ab-df67-49a7-b237-78e143d93d05?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Ac285f9ab-df67-49a7-b237-78e143d93d05",
-    "location": "Cedar Rapids, IA",
-    "locations": [
-      "Cedar Rapids, IA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "entry",
-    "skills": [
-      "Python",
-      "C++"
-    ],
-    "posted": "2026-12-15T21:10:57.692Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:4f57ab11-b06b-4204-aa8c-6c140b534222",
     "companyId": "company_1c981def6d6ed2f1d4b7e4f4f61350c2",
     "company": "AECOM",
@@ -3425,32 +3538,6 @@
     "companyTier": "B",
     "companyBadges": [
       "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:418b0459-b2be-442c-bf1f-28957343bedb",
-    "companyId": "company_d053a52470e71086531f20bbe8d8af5a",
-    "company": "Varda Space Industries",
-    "companyDomain": "varda.com",
-    "role": "Mission Operations and Autonomy Engineer, Re-Entry Spacecraft",
-    "applyUrl": "https://www.landed.jobs/jobs/418b0459-b2be-442c-bf1f-28957343bedb?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A418b0459-b2be-442c-bf1f-28957343bedb",
-    "location": "El Segundo, CA",
-    "locations": [
-      "El Segundo, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "",
-    "skills": [
-      "Python",
-      "JavaScript"
-    ],
-    "posted": "2026-12-15T15:32:43.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$500M valuation",
-      "Series C"
     ]
   },
   {
@@ -3519,29 +3606,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$55.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:84f2d628-5e4c-4ef4-9235-af6b5a4fe28f",
-    "companyId": "company_7e0372b254ef39b2dd87db282918a40a",
-    "company": "Symbotic",
-    "companyDomain": "symbotic.com",
-    "role": "Intern- Automation Maintenance Technician",
-    "applyUrl": "https://www.landed.jobs/jobs/84f2d628-5e4c-4ef4-9235-af6b5a4fe28f?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A84f2d628-5e4c-4ef4-9235-af6b5a4fe28f",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$25B valuation",
       "Public"
     ]
   },
@@ -3948,29 +4012,6 @@
     "companyBadges": [
       "$1B valuation",
       "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:013d54bf-2b2a-4e5a-b2c3-1ec4a3eb4a93",
-    "companyId": "company_7e0372b254ef39b2dd87db282918a40a",
-    "company": "Symbotic",
-    "companyDomain": "symbotic.com",
-    "role": "Senior Robotics Controls Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/013d54bf-2b2a-4e5a-b2c3-1ec4a3eb4a93?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A013d54bf-2b2a-4e5a-b2c3-1ec4a3eb4a93",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$25B valuation",
-      "Public"
     ]
   },
   {
@@ -4395,31 +4436,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$25.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:3a211cfb-0763-4f5d-ab58-56a7dd120fac",
-    "companyId": "company_e10f5af7f5cb0c43a19eedea83dbf62e",
-    "company": "Arcadis",
-    "companyDomain": "arcadis.com",
-    "role": "Instrumentation and Controls Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/3a211cfb-0763-4f5d-ab58-56a7dd120fac?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A3a211cfb-0763-4f5d-ab58-56a7dd120fac",
-    "location": "Phoenix, AZ +3",
-    "locations": [
-      "Phoenix, AZ",
-      "Las Vegas, NV",
-      "Irvine, CA",
-      "San Diego, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-04T10:18:36.000Z",
-    "companyTier": "B",
-    "companyBadges": [
       "Public"
     ]
   },
@@ -5205,6 +5221,207 @@
     ]
   },
   {
+    "dedupeKey": "job:b83233c7-7ef8-438d-aef5-98ab953d9530",
+    "companyId": "company_984f0c83ba347bb558e109a0887fa3d9",
+    "company": "Tractian",
+    "companyDomain": "tractian.com",
+    "role": "Robotics Engineer, AI Lab",
+    "applyUrl": "https://www.landed.jobs/jobs/b83233c7-7ef8-438d-aef5-98ab953d9530?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Ab83233c7-7ef8-438d-aef5-98ab953d9530",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-11-25T22:02:13.423Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC W21",
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:af570538-7274-426c-b386-9c54a658cc0e",
+    "companyId": "company_3f58b9552ff4318752b8e9166fc51940",
+    "company": "Avride",
+    "companyDomain": "avride.ai",
+    "role": "Robot Service Technician Assistant - Part-Time – Contract",
+    "applyUrl": "https://www.landed.jobs/jobs/af570538-7274-426c-b386-9c54a658cc0e?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Aaf570538-7274-426c-b386-9c54a658cc0e",
+    "location": "Prairie View, TX",
+    "locations": [
+      "Prairie View, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-21T19:20:31.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$4B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:78ffabf7-0799-4bc5-8acb-625fcf1cdbda",
+    "companyId": "company_c794a87d5321887ba519e9967e83cb43",
+    "company": "Motional",
+    "companyDomain": "motional.com",
+    "role": "Staff Engineer Team Lead, Autonomy Actions Sustaining",
+    "applyUrl": "https://www.landed.jobs/jobs/78ffabf7-0799-4bc5-8acb-625fcf1cdbda?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A78ffabf7-0799-4bc5-8acb-625fcf1cdbda",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Boston, MA",
+      "Las Vegas, NV",
+      "Pittsburgh, PA",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "C++"
+    ],
+    "posted": "2026-12-21T17:08:06.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:41bbdcce-1ea4-4c4b-8dcf-8345c55955e0",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Senior Vehicle Access Embedded Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/41bbdcce-1ea4-4c4b-8dcf-8345c55955e0?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A41bbdcce-1ea4-4c4b-8dcf-8345c55955e0",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-21T15:07:04.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:56ccafd0-7d29-466b-8b05-f6690735b05e",
+    "companyId": "company_abdb10c574471a58920b442e96cdbaf1",
+    "company": "Ricoh Canada",
+    "companyDomain": "ricoh.ca",
+    "role": "Administrator, Systems Operator, SA",
+    "applyUrl": "https://www.landed.jobs/jobs/56ccafd0-7d29-466b-8b05-f6690735b05e?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A56ccafd0-7d29-466b-8b05-f6690735b05e",
+    "location": "Knoxville, TN",
+    "locations": [
+      "Knoxville, TN"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "mid",
+    "skills": [
+      "Java",
+      "SQL"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:93b3a7e0-b756-43f7-a090-9c1179285da2",
+    "companyId": "company_4ba02b31fcc5a83464184e3c8d208cb9",
+    "company": "LivaNova",
+    "companyDomain": "livanova.com",
+    "role": "Principal Firmware Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/93b3a7e0-b756-43f7-a090-9c1179285da2?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A93b3a7e0-b756-43f7-a090-9c1179285da2",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:5d054d82-ace3-454f-9521-99450e09f314",
+    "companyId": "company_d2517772c034f866214f2a7634d3251b",
+    "company": "Piping Rock Health Products",
+    "companyDomain": "pipingrock.com",
+    "role": "Controls Engineer - Days",
+    "applyUrl": "https://www.landed.jobs/jobs/5d054d82-ace3-454f-9521-99450e09f314?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A5d054d82-ace3-454f-9521-99450e09f314",
+    "location": "Vancouver, WA",
+    "locations": [
+      "Vancouver, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-20T08:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:cd68d437-ca41-402c-84bf-4719346a3dcf",
+    "companyId": "company_52cfb5998f5b7e9e09c75e75d40aaad7",
+    "company": "Path Robotics",
+    "companyDomain": "path-robotics.com",
+    "role": "Robotic Cell Operators",
+    "applyUrl": "https://www.landed.jobs/jobs/cd68d437-ca41-402c-84bf-4719346a3dcf?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Acd68d437-ca41-402c-84bf-4719346a3dcf",
+    "location": "Columbus, OH",
+    "locations": [
+      "Columbus, OH"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "entry",
+    "skills": [
+      "AWS"
+    ],
+    "posted": "2026-12-19T19:24:38.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:1f7a3228-17fd-49c2-87e9-94d6d1064c0e",
+    "companyId": "company_87f91e1b268244c758fa6fb45fa29454",
+    "company": "Simbe Robotics",
+    "companyDomain": "simberobotics.com",
+    "role": "Senior/Staff Electrical Engineer, Hardware and Firmware",
+    "applyUrl": "https://www.landed.jobs/jobs/1f7a3228-17fd-49c2-87e9-94d6d1064c0e?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A1f7a3228-17fd-49c2-87e9-94d6d1064c0e",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "senior",
+    "skills": [
+      "C++"
+    ],
+    "posted": "2026-12-19T01:34:54.684Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:dff96627-5acf-4bd1-a372-331e965b752c",
     "companyId": "company_a05bd45f497b34674abe782c685e0c7a",
     "company": "Voyager Space",
@@ -5463,6 +5680,31 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:c8dcc4c5-2ba8-4239-bc13-a2e587145900",
+    "companyId": "company_59a62d9ae0cec1763e2d215226a1658b",
+    "company": "Allwyn Corp",
+    "companyDomain": "allwyncorp.com",
+    "role": "Senior Embedded Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c8dcc4c5-2ba8-4239-bc13-a2e587145900?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Ac8dcc4c5-2ba8-4239-bc13-a2e587145900",
+    "location": "Allwyn US - Hybrid",
+    "locations": [
+      "Allwyn US - Hybrid"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "C++",
+      "Python",
+      "Docker",
+      "Jenkins"
+    ],
+    "posted": "2026-12-18T14:14:41.930Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:5e70bb19-21aa-406e-b200-3fd68ae168d3",
     "companyId": "company_3760453934a0c93df902302dbc18cbef",
     "company": "Proxima",
@@ -5661,6 +5903,26 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:51892003-9f26-4fe7-b167-393e58b5233a",
+    "companyId": "company_38ab354ee17179437cf9f43438f9cbca",
+    "company": "Copeland",
+    "companyDomain": "copeland.com",
+    "role": "Quality Test Technician - Firmware",
+    "applyUrl": "https://www.landed.jobs/jobs/51892003-9f26-4fe7-b167-393e58b5233a?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A51892003-9f26-4fe7-b167-393e58b5233a",
+    "location": "Kennesaw, GA",
+    "locations": [
+      "Kennesaw, GA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:593a2039-cabe-418d-9010-a0af83528c77",
     "companyId": "company_995cec19d78dab39d834fb3e266ebd4a",
     "company": "Boston Dynamics",
@@ -5675,6 +5937,26 @@
     "region": "us",
     "family": "software_engineering",
     "level": "intern",
+    "skills": [],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:5c21561a-9627-448b-8ffe-9ae4edff0450",
+    "companyId": "company_fbe5560e78ef8b65245e23de8673658e",
+    "company": "General Motors",
+    "companyDomain": "gm.com",
+    "role": "Staff Autonomy Systems Engineer, Multi-Platform Validation",
+    "applyUrl": "https://www.landed.jobs/jobs/5c21561a-9627-448b-8ffe-9ae4edff0450?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A5c21561a-9627-448b-8ffe-9ae4edff0450",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
     "skills": [],
     "posted": "2026-12-18T00:00:00.000Z",
     "companyTier": "U",
@@ -5835,6 +6117,26 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:91bf1f07-6ef1-4da8-8820-316f6aa569c2",
+    "companyId": "company_fbe5560e78ef8b65245e23de8673658e",
+    "company": "General Motors",
+    "companyDomain": "gm.com",
+    "role": "Principal Systems Engineer, Autonomy",
+    "applyUrl": "https://www.landed.jobs/jobs/91bf1f07-6ef1-4da8-8820-316f6aa569c2?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A91bf1f07-6ef1-4da8-8820-316f6aa569c2",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:ab64b841-1471-4af7-b368-96bac04e7f74",
     "companyId": "company_995cec19d78dab39d834fb3e266ebd4a",
     "company": "Boston Dynamics",
@@ -5849,6 +6151,29 @@
     "region": "us",
     "family": "software_engineering",
     "level": "intern",
+    "skills": [],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b000c301-d66e-4990-bd56-809a7bc9a721",
+    "companyId": "company_98eb7fdf1fcd4cec7ef2ad72fceab3d1",
+    "company": "Rockwell Automation",
+    "companyDomain": "rockwellautomation.com",
+    "role": "Deployment Support Technician - Robotics",
+    "applyUrl": "https://www.landed.jobs/jobs/b000c301-d66e-4990-bd56-809a7bc9a721?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Ab000c301-d66e-4990-bd56-809a7bc9a721",
+    "location": "Tennessee, TN +3",
+    "locations": [
+      "Tennessee, TN",
+      "Indiana, PA",
+      "Ohio, OH",
+      "Michigan, MI"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "mid",
     "skills": [],
     "posted": "2026-12-18T00:00:00.000Z",
     "companyTier": "U",
@@ -6543,20 +6868,42 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:43e26f7a-5895-47a7-971b-06d82439fcda",
-    "companyId": "company_7c2783b2159a94c982bab12bee0d81c0",
-    "company": "American Electric Power",
-    "companyDomain": "aep.com",
-    "role": "Engineer Assc- Engineer Principal (Protection and Controls Engineer)",
-    "applyUrl": "https://www.landed.jobs/jobs/43e26f7a-5895-47a7-971b-06d82439fcda?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A43e26f7a-5895-47a7-971b-06d82439fcda",
-    "location": "Roanoke, VA",
+    "dedupeKey": "job:49426319-59c8-4fde-874e-4832140f2f63",
+    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
+    "company": "Genentech",
+    "companyDomain": "gene.com",
+    "role": "Principal/Lead Automation Engineer, Autonomous Lab Science & Technology",
+    "applyUrl": "https://www.landed.jobs/jobs/49426319-59c8-4fde-874e-4832140f2f63?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A49426319-59c8-4fde-874e-4832140f2f63",
+    "location": "South San Francisco, CA",
     "locations": [
-      "Roanoke, VA"
+      "South San Francisco, CA"
     ],
     "remote": "",
     "region": "us",
     "family": "hardware_robotics",
     "level": "principal",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:5bc4593c-9ae8-4ab0-9ed2-ac5c9d6e41a1",
+    "companyId": "company_d0f450c4753d2ebea9f30e635ff85476",
+    "company": "Altium Packaging",
+    "companyDomain": "altiumpkg.com",
+    "role": "Automation Tech II- Day Shift",
+    "applyUrl": "https://www.landed.jobs/jobs/5bc4593c-9ae8-4ab0-9ed2-ac5c9d6e41a1?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A5bc4593c-9ae8-4ab0-9ed2-ac5c9d6e41a1",
+    "location": "Phoenix, AZ",
+    "locations": [
+      "Phoenix, AZ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "senior",
     "skills": [],
     "posted": "2026-12-17T00:00:00.000Z",
     "companyTier": "U",
@@ -6578,6 +6925,28 @@
     "family": "hardware_robotics",
     "level": "entry",
     "skills": [],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:722c41f7-591b-4230-a63a-a04809fd2c79",
+    "companyId": "company_f88d6f524249e750c653916007edc860",
+    "company": "Avantor",
+    "companyDomain": "avantorsciences.com",
+    "role": "Controls Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/722c41f7-591b-4230-a63a-a04809fd2c79?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A722c41f7-591b-4230-a63a-a04809fd2c79",
+    "location": "Carpinteria, CA",
+    "locations": [
+      "Carpinteria, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "mid",
+    "skills": [
+      "go"
+    ],
     "posted": "2026-12-17T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
@@ -6626,6 +6995,28 @@
     "companyBadges": [
       "Public"
     ]
+  },
+  {
+    "dedupeKey": "job:a2558fc7-06b1-4c68-a961-45bf9b169daf",
+    "companyId": "company_c1c7251f419471e0ddca44550ca7b4f3",
+    "company": "Genentech",
+    "companyDomain": "gene.com",
+    "role": "Senior Automation Engineer, Automation Science & Technology, Autonomous Lab Accelerator",
+    "applyUrl": "https://www.landed.jobs/jobs/a2558fc7-06b1-4c68-a961-45bf9b169daf?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Aa2558fc7-06b1-4c68-a961-45bf9b169daf",
+    "location": "South San Francisco, CA",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:b4cb71e1-1b43-45ca-b27d-bc3649d64faa",
@@ -6690,6 +7081,26 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:d690dbdd-3416-4c11-adea-16d339c33c5b",
+    "companyId": "company_7eb4e551729012bc5d69b077749b3891",
+    "company": "Magna International",
+    "companyDomain": "magna.com",
+    "role": "Senior Engineer – Autonomous Mobile Robots (AMR)",
+    "applyUrl": "https://www.landed.jobs/jobs/d690dbdd-3416-4c11-adea-16d339c33c5b?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Ad690dbdd-3416-4c11-adea-16d339c33c5b",
+    "location": "Troy, MI",
+    "locations": [
+      "Troy, MI"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "hardware_robotics",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:d9c29a37-4a4c-4ffc-b12b-72cd5d56b333",
     "companyId": "company_09f96db00f8ee71ae01cafb998192611",
     "company": "ProMach",
@@ -6710,20 +7121,20 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:e0c1d53c-a227-4e46-82ec-196213dd6ba0",
-    "companyId": "company_efe72017dbb94fdf6cd89ed71c8a6335",
-    "company": "C&S Wholesale Grocers",
-    "companyDomain": "cswg.com",
-    "role": "Automation Technician l",
-    "applyUrl": "https://www.landed.jobs/jobs/e0c1d53c-a227-4e46-82ec-196213dd6ba0?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Ae0c1d53c-a227-4e46-82ec-196213dd6ba0",
-    "location": "Windsor Locks, CT",
+    "dedupeKey": "job:e462dbfa-2729-4ac0-8eb0-25a6cb4e7e52",
+    "companyId": "company_fbe5560e78ef8b65245e23de8673658e",
+    "company": "General Motors",
+    "companyDomain": "gm.com",
+    "role": "Senior Robotics Hardware Integration Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/e462dbfa-2729-4ac0-8eb0-25a6cb4e7e52?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Ae462dbfa-2729-4ac0-8eb0-25a6cb4e7e52",
+    "location": "Mountain View, CA",
     "locations": [
-      "Windsor Locks, CT"
+      "Mountain View, CA"
     ],
     "remote": "",
     "region": "us",
     "family": "hardware_robotics",
-    "level": "entry",
+    "level": "senior",
     "skills": [],
     "posted": "2026-12-17T00:00:00.000Z",
     "companyTier": "U",
@@ -6899,412 +7310,6 @@
       "computer vision"
     ],
     "posted": "2026-12-16T21:45:46.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:6bf85f70-76b6-4c54-9878-dcbb8af43da6",
-    "companyId": "company_0626d6bc9e0d29496c9c76f50d8e9ba1",
-    "company": "McWane, Inc.",
-    "companyDomain": "mcwane.com",
-    "role": "TYC-Controls Engineer (Onsite)",
-    "applyUrl": "https://www.landed.jobs/jobs/6bf85f70-76b6-4c54-9878-dcbb8af43da6?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A6bf85f70-76b6-4c54-9878-dcbb8af43da6",
-    "location": "Marshfield, MO",
-    "locations": [
-      "Marshfield, MO"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-16T20:48:32.115Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:f294c539-eec4-410a-bb52-df04260c682e",
-    "companyId": "company_b5882372d2a6445c558c6804dee34a60",
-    "company": "Cintal",
-    "companyDomain": "cintal.com",
-    "role": "Controls Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/f294c539-eec4-410a-bb52-df04260c682e?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Af294c539-eec4-410a-bb52-df04260c682e",
-    "location": "East Peoria, IL",
-    "locations": [
-      "East Peoria, IL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-16T20:06:28.770Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:7eb4e991-80c8-498b-913b-a48baf6b0bda",
-    "companyId": "company_52cfb5998f5b7e9e09c75e75d40aaad7",
-    "company": "Path Robotics",
-    "companyDomain": "path-robotics.com",
-    "role": "Mission Control Support Specialist - 2nd shift",
-    "applyUrl": "https://www.landed.jobs/jobs/7eb4e991-80c8-498b-913b-a48baf6b0bda?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A7eb4e991-80c8-498b-913b-a48baf6b0bda",
-    "location": "Columbus, OH",
-    "locations": [
-      "Columbus, OH"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "",
-    "skills": [
-      "computer vision"
-    ],
-    "posted": "2026-12-16T19:15:02.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:de01d392-6555-4128-a633-b8e00c21daba",
-    "companyId": "company_cbd3f7e7fdf40ac4544a71b51b3c8c01",
-    "company": "Agility Robotics",
-    "companyDomain": "agilityrobotics.com",
-    "role": "Senior Staff Software Engineer, Perception Sensors",
-    "applyUrl": "https://www.landed.jobs/jobs/de01d392-6555-4128-a633-b8e00c21daba?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Ade01d392-6555-4128-a633-b8e00c21daba",
-    "location": "Oregon, OR",
-    "locations": [
-      "Oregon, OR"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "C++",
-      "observability",
-      "Python"
-    ],
-    "posted": "2026-12-16T19:09:12.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:4a184f24-626e-44a7-a67f-17d7044005fb",
-    "companyId": "company_5fd485f23a8d44260a8bb51814538180",
-    "company": "Firestorm",
-    "companyDomain": "launchfirestorm.com",
-    "role": "Senior Robotics Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/4a184f24-626e-44a7-a67f-17d7044005fb?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A4a184f24-626e-44a7-a67f-17d7044005fb",
-    "location": "San Diego, CA",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "C++"
-    ],
-    "posted": "2026-12-16T18:33:49.494Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:5f39e73f-ddcf-48b4-b793-4a1606b50ec4",
-    "companyId": "company_a437f8670e28beb50793645528a04874",
-    "company": "Hunter Douglas",
-    "companyDomain": "hunterdouglas.com",
-    "role": "Automation & Controls Engineer I",
-    "applyUrl": "https://www.landed.jobs/jobs/5f39e73f-ddcf-48b4-b793-4a1606b50ec4?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A5f39e73f-ddcf-48b4-b793-4a1606b50ec4",
-    "location": "Broomfield, CO · Colombia",
-    "locations": [
-      "Broomfield, CO",
-      "Colombia"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-16T15:47:21.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:7b2f5cf8-184f-4b41-ad47-f988420fe2da",
-    "companyId": "company_912645652c84795f5ef25af3ad6aca73",
-    "company": "Scout Motors",
-    "companyDomain": "scoutmotors.com",
-    "role": "Senior Manager, Embedded Platform Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/7b2f5cf8-184f-4b41-ad47-f988420fe2da?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A7b2f5cf8-184f-4b41-ad47-f988420fe2da",
-    "location": "Charlotte, NC",
-    "locations": [
-      "Charlotte, NC"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Kubernetes",
-      "AWS",
-      "GitHub Actions",
-      "Docker"
-    ],
-    "posted": "2026-12-16T14:42:31.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:d993cf07-49e3-4ca6-8c01-1492514c9aa9",
-    "companyId": "company_e3d6f381cc239ce2a91b9b48b68b83d3",
-    "company": "Formic",
-    "companyDomain": "formic.co",
-    "role": "Full Stack Software Engineer - Robotics",
-    "applyUrl": "https://www.landed.jobs/jobs/d993cf07-49e3-4ca6-8c01-1492514c9aa9?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Ad993cf07-49e3-4ca6-8c01-1492514c9aa9",
-    "location": "Chicago, IL · Bolingbrook, IL",
-    "locations": [
-      "Chicago, IL",
-      "Bolingbrook, IL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "Python",
-      "React",
-      "gRPC",
-      "AWS",
-      "Docker",
-      "Datadog",
-      "React Native"
-    ],
-    "posted": "2026-12-16T14:35:13.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:e586c55c-afdf-4cd4-a6f8-a46ba9fe4b38",
-    "companyId": "company_3e74caa5c29433013e2a2cfcf7365ec8",
-    "company": "Amerit Fleet Solutions",
-    "companyDomain": "ameritfleetsolutions.com",
-    "role": "EV Technician/Autonomous Vehicle Mechanic",
-    "applyUrl": "https://www.landed.jobs/jobs/e586c55c-afdf-4cd4-a6f8-a46ba9fe4b38?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Ae586c55c-afdf-4cd4-a6f8-a46ba9fe4b38",
-    "location": "Kenner, LA",
-    "locations": [
-      "Kenner, LA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-16T05:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:87665e41-9b46-43ed-a76d-adf5cc312dbd",
-    "companyId": "company_794b21a11ae6f032e1f64fda75130292",
-    "company": "Agtonomy",
-    "companyDomain": "agtonomy.com",
-    "role": "Site Test Lead – Industrial Autonomous Vehicles",
-    "applyUrl": "https://www.landed.jobs/jobs/87665e41-9b46-43ed-a76d-adf5cc312dbd?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A87665e41-9b46-43ed-a76d-adf5cc312dbd",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-16T01:22:26.916Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:fad233b2-0825-4566-b4f9-7402445607d7",
-    "companyId": "company_204f08c4594c20b9e2ffb35d3e3a035c",
-    "company": "Saildrone",
-    "companyDomain": "saildrone.com",
-    "role": "Vehicle Assembly & Service Technician - Tech Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/fad233b2-0825-4566-b4f9-7402445607d7?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3Afad233b2-0825-4566-b4f9-7402445607d7",
-    "location": "Alameda, CA",
-    "locations": [
-      "Alameda, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-12-16T00:54:14.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:0931a904-3c6a-4204-b8c0-a40c656ee223",
-    "companyId": "company_9a3c306eb83cfe463dd340a4784737e8",
-    "company": "Stanley Black & Decker",
-    "companyDomain": "stanleyblackanddecker.com",
-    "role": "Field Implementation Associate (Robotics – DEWALT)",
-    "applyUrl": "https://www.landed.jobs/jobs/0931a904-3c6a-4204-b8c0-a40c656ee223?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A0931a904-3c6a-4204-b8c0-a40c656ee223",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "hardware_robotics",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:0bab66cc-4609-4810-8f57-5770899ae8dc",
-    "companyId": "company_7bf8fa2643c1197c749dba966aed0a85",
-    "company": "CACI International",
-    "companyDomain": "caci.com",
-    "role": "Senior Embedded Software Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/0bab66cc-4609-4810-8f57-5770899ae8dc?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A0bab66cc-4609-4810-8f57-5770899ae8dc",
-    "location": "Danbury, CT",
-    "locations": [
-      "Danbury, CT"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "C#"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:38a7a6be-7a64-4ea7-8a28-5f226a1bf355",
-    "companyId": "company_472d0cf0615e64501bba17fd74b84e7c",
-    "company": "Reliable Controls Corporation",
-    "companyDomain": "rcontrols.com",
-    "role": "Senior Process Controls Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/38a7a6be-7a64-4ea7-8a28-5f226a1bf355?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A38a7a6be-7a64-4ea7-8a28-5f226a1bf355",
-    "location": "Salt Lake City, UT",
-    "locations": [
-      "Salt Lake City, UT"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:41b43156-dbf6-49a1-a371-407d16e155ee",
-    "companyId": "company_f5d3f6e772a28d1a7c8526379dd3a2d9",
-    "company": "AeroFarms",
-    "companyDomain": "aerofarms.com",
-    "role": "Multi-Craft Maintenance Technician - Day Shift",
-    "applyUrl": "https://www.landed.jobs/jobs/41b43156-dbf6-49a1-a371-407d16e155ee?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A41b43156-dbf6-49a1-a371-407d16e155ee",
-    "location": "Danville, VA",
-    "locations": [
-      "Danville, VA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$1.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:48fe0b5e-ad34-4620-8af4-dfd72b01d682",
-    "companyId": "company_afd2668bcd74bb5b891837e8dfd0901e",
-    "company": "PACIV",
-    "companyDomain": "paciv.com",
-    "role": "Automation & Controls Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/48fe0b5e-ad34-4620-8af4-dfd72b01d682?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A48fe0b5e-ad34-4620-8af4-dfd72b01d682",
-    "location": "McMurray, PA",
-    "locations": [
-      "McMurray, PA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "C++",
-      "C#",
-      "SQL"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:4e3ee960-dda1-4ed7-885e-f61d50342c1e",
-    "companyId": "company_5ac850c9c13d5c2c33386530e778ba51",
-    "company": "Draper",
-    "companyDomain": "draper.com",
-    "role": "Principal Embedded Software Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/4e3ee960-dda1-4ed7-885e-f61d50342c1e?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A4e3ee960-dda1-4ed7-885e-f61d50342c1e",
-    "location": "Cambridge, MA",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "principal",
-    "skills": [],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:5660f609-1bc4-4073-b933-984f6cd4b6eb",
-    "companyId": "company_2546fb2953c3c536bd86a2e8eb12664f",
-    "company": "Parsons Corporation",
-    "companyDomain": "parsons.com",
-    "role": "Guidance, Navigation, and Control (Summer 2027)",
-    "applyUrl": "https://www.landed.jobs/jobs/5660f609-1bc4-4073-b933-984f6cd4b6eb?utm_source=github&utm_medium=referral&utm_campaign=github-ai-robotics-and-embedded-jobs&utm_content=job%3A5660f609-1bc4-4073-b933-984f6cd4b6eb",
-    "location": "Huntsville, AL",
-    "locations": [
-      "Huntsville, AL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "hardware_robotics",
-    "level": "intern",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   }
